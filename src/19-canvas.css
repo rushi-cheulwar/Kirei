@@ -1,0 +1,15 @@
+.canvas-card-menu {
+  outline: var(--custom-border);
+  border-radius: var(--radius-s);
+
+  & .canvas-card-menu-button {
+    background-color: var(--background-primary);
+    --icon-size: var(--size-4-6);
+  }
+}
+
+@media (hover: hover) {
+  .canvas-card-menu .canvas-card-menu-button.mod-draggable:hover svg {
+    transform: translateY(-1px) scale(var(--direction), 1);
+  }
+}

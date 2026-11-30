@@ -1,0 +1,40 @@
+/* whole tab container */
+.workspace-tab-header-container {
+  border-bottom: transparent;
+  background-color: var(--background-primary);
+}
+
+/* disable tab shadow on hover (inactive) */
+@media (hover: hover) {
+  .workspace-tab-header-container .workspace-tab-header:not(.is-active):hover {
+    background-color: var(--tab-background-hover);
+    box-shadow: none;
+  }
+}
+
+/* disable tab separator */
+.workspace .mod-root .workspace-tab-header-inner::after {
+  display: none;
+}
+
+/* disable default active tab styling */
+.workspace .mod-root .workspace-tab-header.is-active {
+  box-shadow: none;
+
+  &::before,
+  &::after {
+    display: none;
+  }
+}
+
+/* pinned tab icon */
+.workspace-tab-header-status-icon.mod-pinned {
+  rotate: 30deg;
+  color: var(--tab-text-color-focused-active-current);
+  transform: scale(0.85);
+}
+
+/* remove tab list icon */
+.mod-root .workspace-tab-header-tab-list {
+  display: none;
+}

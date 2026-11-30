@@ -1,0 +1,5 @@
+body {
+  --blockquote-border-thickness: 2.5px;
+  --blockquote-border-color: hsla(var(--color-accent-hsl), 0.8);
+  --blockquote-color: var(--text-muted);
+}

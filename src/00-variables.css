@@ -1,0 +1,14 @@
+body {
+  --custom-border: var(--divider-width) solid var(--divider-color);
+  --custom-border-2: var(--divider-width) solid var(--color-base-35);
+  --hotkey-radius: var(--radius-s);
+  --pill-radius: var(--radius-s);
+  --scrollbar-width: 10px;
+}
+
+body {
+  --radius-s: 4px;
+  --radius-m: 4px;
+  --radius-l: 4px;
+  --radius-xl: 4px;
+}

@@ -1,0 +1,23 @@
+.empty-state-action-list {
+  & :is(.text-button-label, .empty-state-hotkey) {
+    display: none;
+  }
+}
+
+.empty-state-action-list {
+  gap: 1em;
+}
+
+.empty-state-action-list > .text-icon-button.mod-pill {
+  --no-tooltip: false;
+  border: none;
+  color: var(--icon-color);
+  transform: scale(1.3);
+  transition: 0.3s ease;
+  color: var(--color-base-60);
+
+  &:hover {
+    background-color: transparent;
+    transform: scale(1.2);
+  }
+}

@@ -1,0 +1,6 @@
+.markdown-source-view.mod-cm6 hr,
+.markdown-preview-view hr {
+  height: 2px;
+  border: none;
+  border-bottom: 2px dashed var(--background-modifier-border);
+}

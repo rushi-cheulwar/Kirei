@@ -1,0 +1,25 @@
+body {
+  --table-header-border-width: 0;
+  --table-column-first-border-width: 0;
+  --table-column-last-border-width: 0;
+  --table-row-last-border-width: 0;
+  --table-text-size: calc(var(--font-text-size) - 1px);
+}
+
+/* full width */
+table,
+.markdown-source-view.mod-cm6 .cm-table-widget .table-wrapper {
+  width: 100%;
+}
+
+/* add row/column buttons */
+.markdown-source-view.mod-cm6
+  .cm-table-widget
+  :is(.table-row-btn, .table-col-btn) {
+  transition: none;
+
+  &:hover {
+    border: var(--custom-border);
+    border-radius: var(--radius-s);
+  }
+}

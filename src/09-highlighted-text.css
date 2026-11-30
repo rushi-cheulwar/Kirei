@@ -1,0 +1,8 @@
+body {
+  --highlight-opacity: 20%;
+}
+.markdown-rendered mark,
+.cm-formatting-highlight,
+.cm-highlight {
+  text-decoration: 2px underline rgb(from var(--highlight-background) r g b / 1);
+}

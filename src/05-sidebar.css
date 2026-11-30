@@ -1,0 +1,35 @@
+/* left aligned nav buttons */
+body:not(.is-mobile) .nav-buttons-container {
+  justify-content: left;
+}
+
+/* file explorer */
+.nav-files-container {
+  padding-left: var(--size-4-2);
+}
+
+/* active item */
+body:not(.is-grabbing) .tree-item-self.is-active:hover,
+.tree-item-self.is-active {
+  border-radius: var(--radius-s);
+  outline: var(--custom-border-2);
+}
+
+/* vault switcher */
+body:not(.is-mobile)
+  .workspace-split.mod-left-split
+  .workspace-sidedock-vault-profile {
+  width: auto;
+  margin-inline: 0.5em;
+  border: var(--custom-border-2);
+  margin-bottom: 0.6rem;
+  border-radius: var(--radius-m);
+  padding: 0.5em;
+}
+
+body:not(.is-mobile) .workspace-drawer-vault-switcher-icon svg {
+  display: none;
+}
+body:not(.is-mobile) .workspace-drawer-vault-actions .svg-icon.help {
+  display: none;
+}

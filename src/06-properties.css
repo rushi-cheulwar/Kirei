@@ -1,0 +1,39 @@
+body {
+  --metadata-gap: 2px;
+  --metadata-label-width: 7em;
+}
+
+body:not(.is-mobile)
+  .mod-root
+  .workspace-leaf-content[data-type="markdown"]
+  .view-content {
+  container-type: inline-size;
+  container-name: markdown-pane;
+}
+
+body:not(.is-mobile)
+  .mod-root
+  .workspace-leaf-content[data-type="markdown"]
+  .metadata-content {
+  columns: 1;
+}
+
+@container markdown-pane (min-width: 700px) {
+  body:not(.is-mobile)
+    .mod-root
+    .workspace-leaf-content[data-type="markdown"]
+    .metadata-content {
+    columns: 2;
+  }
+}
+
+/* add property button */
+.metadata-container .metadata-show-source-button,
+.metadata-container .metadata-add-button {
+  padding-inline-start: var(--size-2-2);
+  color: var(--text-faint);
+
+  &:hover {
+    color: var(--text-muted);
+  }
+}

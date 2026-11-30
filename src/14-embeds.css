@@ -1,0 +1,8 @@
+body {
+  --embed-background: var(--background-secondary);
+  --embed-border-start: var(--custom-border);
+  --embed-border-end: var(--custom-border);
+  --embed-border-top: var(--custom-border);
+  --embed-border-bottom: var(--custom-border);
+  --embed-padding: var(--size-4-2) 0 0 var(--size-4-6);
+}

@@ -1,0 +1,29 @@
+/* line numbers */
+body:not(.canvas-node, .is-phone)
+  .markdown-source-view.mod-cm6.is-readable-line-width
+  .cm-gutters {
+  position: absolute;
+  z-index: 100;
+  margin-inline-start: 20px;
+}
+
+/* hide for smaller window */
+.markdown-source-view.mod-cm6 {
+  container-type: inline-size;
+}
+@container (max-width: 900px) {
+  .markdown-source-view.mod-cm6 .cm-gutters {
+    display: none;
+  }
+}
+
+/* disable for readable line length */
+.markdown-source-view.mod-cm6:not(.is-readable-line-width) .cm-gutters {
+  display: none;
+}
+
+/* active line in gutter */
+.cm-gutterElement.cm-active {
+  color: var(--text-accent);
+  font-weight: var(--h-weight);
+}

@@ -1,0 +1,8 @@
+body {
+  --checkbox-radius: 50%;
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-faint);
+}
+.show-indentation-guide li.task-list-item > :is(ul, ol)::before {
+  --indentation-guide-reading-indent: -1em;
+}

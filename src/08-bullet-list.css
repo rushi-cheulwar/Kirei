@@ -1,0 +1,8 @@
+.list-bullet:after {
+  content: "-";
+  height: unset;
+  width: unset;
+  background: transparent;
+  color: var(--list-marker-color);
+  transform: scale(1.5);
+}

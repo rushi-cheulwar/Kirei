@@ -1,0 +1,107 @@
+/* bottom border */
+.inline-title,
+:is(h1, h2, h3, h4, h5, h6) {
+  border-bottom: var(--custom-border);
+  padding-bottom: var(--size-4-2);
+  margin-bottom: var(--size-4-2);
+}
+
+/* indicators */
+body:not(.is-mobile) .mod-root {
+  :is(h1, h2, h3, h4, h5, h6),
+  .HyperMD-header {
+    display: flex;
+    align-items: center;
+
+    &::before {
+      content: var(--indicator);
+      margin-right: -1rem;
+      transform: translateX(-2rem);
+      font-size: var(--font-ui-small);
+      color: var(--text-faint);
+      font-weight: bold;
+    }
+  }
+}
+
+:is(.HyperMD-header-1, h1) {
+  --indicator: "H1";
+}
+
+:is(.HyperMD-header-2, h2) {
+  --indicator: "H2";
+}
+
+:is(.HyperMD-header-3, h3) {
+  --indicator: "H3";
+}
+
+:is(.HyperMD-header-4, h4) {
+  --indicator: "H4";
+}
+
+:is(.HyperMD-header-5, h5) {
+  --indicator: "H5";
+}
+
+:is(.HyperMD-header-6, h6) {
+  --indicator: "H6";
+}
+
+/* hide for smaller window */
+@container (max-width: 600px) {
+  body:not(.is-mobile) .mod-root {
+    :is(h1, h2, h3, h4, h5, h6)::before,
+    .HyperMD-header::before {
+      display: none;
+    }
+  }
+}
+
+/* disable it for embeds */
+.markdown-embed-content {
+  & :is(h1, h2, h3, h4, h5, h6),
+  .HyperMD-header {
+    &::before {
+      display: none;
+    }
+  }
+}
+
+/* fold heading icon adjustment */
+.markdown-preview-view .heading-collapse-indicator {
+  margin-inline-start: -20px;
+  padding: 0 6px;
+}
+
+/* smaller headings */
+body:not(.css-settings-manager.mini-headings) {
+  --h-letter-spacing: 0;
+  --h-line-height: 1.3;
+  --h-size: 1.2rem;
+  --h-weight: 500;
+  --h1-letter-spacing: var(--h-letter-spacing);
+  --h2-letter-spacing: var(--h-letter-spacing);
+  --h3-letter-spacing: var(--h-letter-spacing);
+  --h4-letter-spacing: var(--h-letter-spacing);
+  --h5-letter-spacing: var(--h-letter-spacing);
+  --h6-letter-spacing: var(--h-letter-spacing);
+  --h1-line-height: var(--h-line-height);
+  --h2-line-height: var(--h-line-height);
+  --h3-line-height: var(--h-line-height);
+  --h4-line-height: var(--h-line-height);
+  --h5-line-height: var(--h-line-height);
+  --h6-line-height: var(--h-line-height);
+  --h1-size: var(--h-size);
+  --h2-size: var(--h-size);
+  --h3-size: var(--h-size);
+  --h4-size: var(--h-size);
+  --h5-size: var(--h-size);
+  --h6-size: var(--h-size);
+  --h1-weight: var(--h-weight);
+  --h2-weight: var(--h-weight);
+  --h3-weight: var(--h-weight);
+  --h4-weight: var(--h-weight);
+  --h5-weight: var(--h-weight);
+  --h6-weight: var(--h-weight);
+}

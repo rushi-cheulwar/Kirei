@@ -1,0 +1,20 @@
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner {
+  background-color: var(--color-base-20);
+  border: var(--custom-border);
+}
+
+/* sidebar active item */
+:is(.mod-top-right-space, .mod-top-left-space)
+  .workspace-tab-header.is-active
+  .workspace-tab-header-inner {
+  border: var(--custom-border-2);
+}
+
+@media (hover: hover) {
+  .workspace-tab-header-container
+    .workspace-tab-header:not(.is-active):hover
+    .workspace-tab-header-inner {
+    background-color: var(--tab-inner-background-hover);
+    border-color: var(--tab-inner-border-color-hover);
+  }
+}

@@ -1,0 +1,16 @@
+.status-bar {
+  border: none;
+  border-top-left-radius: 8px;
+  height: 26px;
+  transition: 0.4s ease;
+  background-color: color-mix(in oklch, var(--background-primary), transparent);
+  backdrop-filter: blur(4px);
+  color: var(--text-faint);
+  padding-bottom: 0;
+
+  &:hover {
+    background-color: var(--background-primary);
+    color: var(--text-muted);
+    transition-delay: 0s;
+  }
+}

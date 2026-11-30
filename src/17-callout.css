@@ -1,0 +1,53 @@
+body {
+  --callout-border-width: var(--border-width);
+  --callout-border-opacity: 0.25;
+  --callout-padding: var(--size-4-3) var(--size-4-5) var(--size-4-3)
+    var(--size-4-5);
+  --callout-radius: var(--radius-s);
+}
+
+.callout-title-inner {
+  margin-right: auto;
+  font-weight: 500;
+}
+
+.callout-content > p,
+.callout-content > ul {
+  margin-bottom: var(--size-4-2);
+  margin-top: var(--size-4-3);
+}
+
+/* custom icons */
+.callout {
+  --callout-icon: pencil-line;
+}
+.callout[data-callout="abstract"],
+.callout[data-callout="summary"],
+.callout[data-callout="tldr"] {
+  --callout-icon: scan-text;
+}
+.callout[data-callout="info"] {
+  --callout-icon: octagon-alert;
+}
+.callout[data-callout="todo"] {
+  --callout-icon: check-check;
+}
+.callout[data-callout="success"],
+.callout[data-callout="check"],
+.callout[data-callout="done"] {
+  --callout-icon: circle-check-big;
+}
+.callout[data-callout="warning"],
+.callout[data-callout="caution"],
+.callout[data-callout="attention"] {
+  --callout-icon: siren;
+}
+.callout[data-callout="failure"],
+.callout[data-callout="fail"],
+.callout[data-callout="missing"] {
+  --callout-icon: octagon-x;
+}
+.callout[data-callout="code"] {
+  --callout-color: var(--callout-quote);
+  --callout-icon: code;
+}

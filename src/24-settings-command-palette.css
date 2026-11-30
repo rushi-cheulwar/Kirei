@@ -1,0 +1,41 @@
+/* left side bg */
+.modal-sidebar,
+.modal.mod-settings .vertical-tab-header {
+  background-color: var(--background-secondary);
+}
+
+/* active item */
+body .community-item.is-selected,
+body:not(.is-phone)
+  :is(.horizontal-tab-nav-item, .vertical-tab-nav-item).is-active {
+  border-radius: var(--radius-s);
+  color: var(--nav-item-color-active);
+  background-color: var(--nav-item-background-active);
+  outline: var(--custom-border-2);
+}
+
+/* modal outline */
+.prompt,
+.modal,
+.menu {
+  box-shadow: var(--shadow-s);
+  border: var(--custom-border);
+}
+
+/*
+command palette
+*/
+
+/* highlighted item */
+.suggestion-item.is-selected {
+  outline: var(--custom-border);
+}
+
+/* key info at bottom */
+.prompt-instruction,
+.suggestion-hotkey {
+  background-color: var(--background-secondary);
+  outline: var(--divider-width) solid var(--divider-color);
+  border-radius: var(--radius-s);
+  padding: 1px 8px;
+}

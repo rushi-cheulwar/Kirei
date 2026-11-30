@@ -1,0 +1,40 @@
+/* @settings
+name: Features
+id: features
+settings:
+  - id: hide-tabs
+    title: Hide Tab Container
+    description: hide tab bar until hovered
+    type: class-toggle
+    default: false
+
+  - id: hide-ribbon
+    title: Hide Ribbon
+    description: hide ribbon until hovered
+    type: class-toggle
+    default: true
+
+  - id: hide-vault
+    title: Hide Vault Switcher
+    description: hide vault switcher until hovered
+    type: class-toggle
+    default: false
+
+  - id: hide-statusbar
+    title: Hide Status Bar
+    description: hide status bar until hovered
+    type: class-toggle
+    default: false
+
+  - id: hide-win-button
+    title: Hide window button
+    description: hide windows min, max, close button
+    type: class-toggle
+    default: false
+
+  - id: mini-headings
+    title: Default headers
+    description: Use default heading style
+    type: class-toggle
+    default: false
+*/

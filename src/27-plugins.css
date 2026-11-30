@@ -1,0 +1,56 @@
+/* calendar */
+.container#calendar-container {
+  & .title {
+    border-bottom: none;
+    padding: 0;
+  }
+
+  & .reset-button {
+    padding: 0;
+    padding-top: 0.1rem;
+  }
+
+  & .day {
+    border-radius: var(--radius-s);
+
+    &.today {
+      font-weight: var(--h-weight);
+    }
+  }
+
+  & .dot {
+    fill: var(--text-normal);
+  }
+
+  & .hollow {
+    stroke: var(--text-normal);
+  }
+}
+
+/* omnisearch */
+.omnisearch-default-highlight {
+  text-decoration: 2px underline rgb(from var(--highlight-background) r g b / 1);
+  text-underline-offset: 1.5px;
+}
+.omnisearch-result__icon {
+  display: none;
+}
+.omnisearch-result__folder-path {
+  color: var(--text-normal);
+
+  &::before {
+    content: "\2937";
+    transform: translateY(-1px) scale(0.9);
+  }
+}
+.omnisearch-result__body {
+  margin-inline-start: 0em;
+  padding-inline-start: 0.5rem;
+  border-left: solid var(--color-base-50);
+}
+
+/* style settings export/import button fix */
+.style-settings-export,
+.style-settings-import {
+  transform: translateY(40%);
+}

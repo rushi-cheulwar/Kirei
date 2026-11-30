@@ -1,0 +1,13 @@
+/* matching text */
+.search-result-file-matched-text {
+  background-color: var(--highlight-background);
+  text-decoration: 2px underline rgb(from var(--highlight-background) r g b / 1);
+}
+
+/* search menu */
+.suggestion-container.mod-search-suggestion .mod-extended {
+  color: var(--text-faint);
+}
+.search-suggest-item.mod-group:not(:first-child) {
+  padding-inline-start: 8px;
+}

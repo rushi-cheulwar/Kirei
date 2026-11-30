@@ -1,0 +1,13 @@
+body {
+  --tag-border-width: 1px;
+  --tag-border-color: var(--divider-color);
+  --tag-border-color-hover: var(--color-base-40);
+  --tag-background: inherit;
+  --tag-background-hover: inherit;
+  --tag-color: var(--color-base-60);
+  --tag-color-hover: var(--text-normal);
+}
+.tag,
+.cm-hashtag {
+  --tag-padding-y: 0.15em;
+}

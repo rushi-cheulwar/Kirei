@@ -1,0 +1,17 @@
+/* ribbon */
+.workspace-ribbon {
+  border-right: none;
+}
+
+/* remove line between sidebar toggle and ribbon */
+.workspace-ribbon.mod-primary:before {
+  border-bottom: none;
+}
+.workspace-ribbon.is-collapsed.mod-primary:before {
+  background-color: var(--background-primary);
+}
+
+/* sidebar toggle bg when collapsed */
+.workspace-ribbon.is-collapsed .sidebar-toggle-button.mod-left {
+  background-color: var(--background-primary);
+}

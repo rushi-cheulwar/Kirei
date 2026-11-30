@@ -1,0 +1,36 @@
+body {
+  --bases-cards-radius: var(--radius-s);
+  --bases-cards-background: var(--background-primary-alt);
+  --bases-table-cell-background-disabled: transparent;
+  --bases-header-border-width: 0;
+  --bases-cards-cover-background: var(--background-secondary);
+}
+
+.bases-cards-cover {
+  position: absolute;
+  overflow: hidden;
+  height: 100px;
+  background-color: var(--bases-cards-cover-background);
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+@container (max-width: 700px) {
+  .bases-header .bases-toolbar-item:not(.bases-toolbar-result-count) {
+    --bases-toolbar-label-display: none;
+    --bases-toolbar-badge-display: none;
+  }
+}
+
+.text-button-label {
+  padding-top: 1px;
+}
+
+/* custom height */
+.bases-embed {
+  --embed-max-height: attr(width px);
+}
+.bases-embed > .bases-view {
+  max-height: var(--embed-max-height);
+  overflow-y: auto;
+}
